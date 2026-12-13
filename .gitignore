@@ -1,0 +1,12 @@
+# Sensitive & local environment files
+db.php
+.env
+*.log
+.DS_Store
+
+# Uploaded user/product files (keep folder structure only)
+uploads/products/*
+!uploads/products/.htaccess
+uploads/thumbnails/*
+uploads/avatars/*
+uploads/id_proofs/*
